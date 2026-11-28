@@ -5,24 +5,307 @@ const categories = [
   {
     name: 'Kurti',
     description: 'Everyday elegance, made effortless.',
-    subcategories: ['Single Kurti', 'Kurti Pant Set', '3 Piece Set', 'Plus Size Kurti'],
-    image: '/WhatsApp Image 2026-11-28 at 1.31.48 PM.jpeg',
+    subcategories: ['Single Kurti', '2 Piece Set', '3 Piece Set'],
+    image: '/kurti/2 piece pair/Women\'s Rayon Embroidered Kurta & Bottom Set (S to 8XL)/WhatsApp Image 2026-11-28 at 3.57.54 PM.jpeg',
   },
   {
     name: 'Saree',
     description: 'A little heirloom magic for every occasion.',
     subcategories: ['Silk Saree', 'Cotton Saree', 'Banarasi Saree', 'Designer Saree', 'Party Wear Saree'],
-    image: '/WhatsApp Image 2026-11-28 at 1.31.43 PM (2).jpeg',
+    image: '/saree/Rose Silk Soft Silk Saree with Zari Weaving Buttis & Tassels Pallu/WhatsApp Image 2026-11-28 at 2.18.58 PM.jpeg',
   },
   {
     name: 'Lehenga Choli',
     description: 'The art of dressing up, beautifully.',
-    subcategories: ['Traditional', 'Wedding', 'Navratri', 'Designer'],
-    image: '/WhatsApp Image 2026-11-28 at 1.31.50 PM.jpeg',
+    subcategories: ['Traditional Lehenga Choli', 'Wedding Lehenga Choli', 'Designer Lehenga Choli', 'Navratri Choli'],
+    image: '/lehnga-choli/TREDITIONAL LAHENGA CHOLI/Royal Pink Frendy Silk Sequins & Thread Embroidered Lehenga Choli Set/WhatsApp Image 2026-11-28 at 3.57.59 PM.jpeg',
   },
 ]
 
 const products = [
+  {
+    id: 'single-kurti-gallery',
+    title: 'Single Kurti Collection',
+    detail: 'Assorted single kurtis · Multiple designs and colours',
+    price: 999,
+    weight: '—',
+    category: 'Kurti',
+    subcategory: 'Single Kurti',
+    image: '/kurti/Single Kurti/WhatsApp Image 2026-11-28 at 2.19.01 PM.jpeg',
+    images: [
+      '/kurti/Single Kurti/WhatsApp Image 2026-11-28 at 2.19.01 PM.jpeg',
+      '/kurti/Single Kurti/WhatsApp Image 2026-11-28 at 2.19.01 PM (1).jpeg',
+      '/kurti/Single Kurti/WhatsApp Image 2026-11-28 at 2.19.02 PM.jpeg',
+      '/kurti/Single Kurti/WhatsApp Image 2026-11-28 at 2.19.02 PM (1).jpeg',
+      '/kurti/Single Kurti/WhatsApp Image 2026-11-28 at 2.19.02 PM (2).jpeg',
+      '/kurti/Single Kurti/WhatsApp Image 2026-11-28 at 2.19.03 PM.jpeg',
+      '/kurti/Single Kurti/WhatsApp Image 2026-11-28 at 2.19.03 PM (1).jpeg',
+      '/kurti/Single Kurti/WhatsApp Image 2026-11-28 at 2.19.03 PM (2).jpeg',
+      '/kurti/Single Kurti/WhatsApp Image 2026-11-28 at 2.19.03 PM (3).jpeg',
+      '/kurti/Single Kurti/WhatsApp Image 2026-11-28 at 2.19.04 PM.jpeg',
+      '/kurti/Single Kurti/WhatsApp Image 2026-11-28 at 2.19.04 PM (1).jpeg',
+      '/kurti/Single Kurti/WhatsApp Image 2026-11-28 at 2.19.05 PM.jpeg',
+      '/kurti/Single Kurti/WhatsApp Image 2026-11-28 at 2.19.05 PM (1).jpeg',
+      '/kurti/Single Kurti/WhatsApp Image 2026-11-28 at 2.19.05 PM (2).jpeg',
+      '/kurti/Single Kurti/WhatsApp Image 2026-11-28 at 2.19.06 PM.jpeg',
+      '/kurti/Single Kurti/WhatsApp Image 2026-11-28 at 2.19.06 PM (1).jpeg',
+      '/kurti/Single Kurti/WhatsApp Image 2026-11-28 at 2.19.06 PM (2).jpeg',
+      '/kurti/Single Kurti/WhatsApp Image 2026-11-28 at 2.19.07 PM.jpeg',
+      '/kurti/Single Kurti/WhatsApp Image 2026-11-28 at 2.19.07 PM (1).jpeg',
+      '/kurti/Single Kurti/WhatsApp Image 2026-11-28 at 2.19.07 PM (2).jpeg',
+      '/kurti/Single Kurti/WhatsApp Image 2026-11-28 at 2.19.08 PM.jpeg',
+      '/kurti/Single Kurti/WhatsApp Image 2026-11-28 at 2.19.08 PM (1).jpeg',
+      '/kurti/Single Kurti/WhatsApp Image 2026-11-28 at 2.19.08 PM (2).jpeg',
+      '/kurti/Single Kurti/WhatsApp Image 2026-11-28 at 2.19.09 PM.jpeg',
+      '/kurti/Single Kurti/WhatsApp Image 2026-11-28 at 2.19.09 PM (1).jpeg',
+      '/kurti/Single Kurti/WhatsApp Image 2026-11-28 at 2.19.09 PM (2).jpeg',
+      '/kurti/Single Kurti/WhatsApp Image 2026-11-28 at 2.19.10 PM.jpeg',
+      '/kurti/Single Kurti/WhatsApp Image 2026-11-28 at 2.19.10 PM (1).jpeg',
+      '/kurti/Single Kurti/WhatsApp Image 2026-11-28 at 2.19.10 PM (2).jpeg',
+      '/kurti/Single Kurti/WhatsApp Image 2026-11-28 at 2.19.11 PM.jpeg',
+      '/kurti/Single Kurti/WhatsApp Image 2026-11-28 at 2.19.11 PM (1).jpeg',
+      '/kurti/Single Kurti/WhatsApp Image 2026-11-28 at 2.19.11 PM (2).jpeg',
+    ],
+    badge: '32 styles',
+  },
+  {
+    id: 'rayon-tasar-navratri',
+    title: 'Rayon & Tasar Silk Lehenga Choli Set',
+    detail: 'Lehenga: 6-meter flair · 41" length · 42" waist · Fully stitched 38" blouse adjustable up to 42" · 2.50 m dupatta',
+    price: 4499,
+    weight: '1.900 kg',
+    category: 'Lehenga Choli',
+    subcategory: 'Navratri Choli',
+    image: '/lehnga-choli/NAVRATRI CHOLI/Rayon & Tasar Silk Lehenga Choli Set/WhatsApp Image 2026-11-28 at 5.17.01 PM.jpeg',
+    images: [
+      '/lehnga-choli/NAVRATRI CHOLI/Rayon & Tasar Silk Lehenga Choli Set/WhatsApp Image 2026-11-28 at 5.17.01 PM.jpeg',
+      '/lehnga-choli/NAVRATRI CHOLI/Rayon & Tasar Silk Lehenga Choli Set/WhatsApp Image 2026-11-28 at 5.17.01 PM (1).jpeg',
+      '/lehnga-choli/NAVRATRI CHOLI/Rayon & Tasar Silk Lehenga Choli Set/WhatsApp Image 2026-11-28 at 5.17.02 PM.jpeg',
+      '/lehnga-choli/NAVRATRI CHOLI/Rayon & Tasar Silk Lehenga Choli Set/WhatsApp Image 2026-11-28 at 5.17.02 PM (1).jpeg',
+      '/lehnga-choli/NAVRATRI CHOLI/Rayon & Tasar Silk Lehenga Choli Set/WhatsApp Image 2026-11-28 at 5.17.02 PM (2).jpeg',
+      '/lehnga-choli/NAVRATRI CHOLI/Rayon & Tasar Silk Lehenga Choli Set/WhatsApp Image 2026-11-28 at 5.17.03 PM.jpeg',
+      '/lehnga-choli/NAVRATRI CHOLI/Rayon & Tasar Silk Lehenga Choli Set/WhatsApp Image 2026-11-28 at 5.17.03 PM (1).jpeg',
+      '/lehnga-choli/NAVRATRI CHOLI/Rayon & Tasar Silk Lehenga Choli Set/WhatsApp Image 2026-11-28 at 5.17.03 PM (2).jpeg',
+      '/lehnga-choli/NAVRATRI CHOLI/Rayon & Tasar Silk Lehenga Choli Set/WhatsApp Image 2026-11-28 at 5.17.04 PM.jpeg',
+      '/lehnga-choli/NAVRATRI CHOLI/Rayon & Tasar Silk Lehenga Choli Set/WhatsApp Image 2026-11-28 at 5.17.04 PM (1).jpeg',
+    ],
+    badge: 'Navratri special',
+  },
+  {
+    id: 'tasar-navratri',
+    title: 'Tasar Silk Lehenga Choli Set',
+    detail: 'Printed sparkle and Gamthi work · 3.80-meter flair · 41" length · 42" waist · Fully stitched blouse · 2.50 m dupatta',
+    price: 3500,
+    weight: '1.100 kg',
+    category: 'Lehenga Choli',
+    subcategory: 'Navratri Choli',
+    image: '/lehnga-choli/NAVRATRI CHOLI/Tasar Silk Lehenga Choli Set/WhatsApp Image 2026-11-28 at 5.17.05 PM.jpeg',
+    badge: 'Navratri special',
+  },
+  {
+    id: 'tasar-bandhej-navratri',
+    title: 'Tasar Silk Bandhej Print Lehenga Choli Set',
+    detail: '4-meter flair · 41" length · 42" waist · Gamthi-work fully stitched blouse · Gotta patti and mirror-work 2.40 m dupatta',
+    price: 2400,
+    weight: '1 kg',
+    category: 'Lehenga Choli',
+    subcategory: 'Navratri Choli',
+    image: '/lehnga-choli/NAVRATRI CHOLI/Tasar Silk Bandhej Print Lehenga Choli Set/WhatsApp Image 2026-11-28 at 5.17.06 PM.jpeg',
+    images: [
+      '/lehnga-choli/NAVRATRI CHOLI/Tasar Silk Bandhej Print Lehenga Choli Set/WhatsApp Image 2026-11-28 at 5.17.06 PM.jpeg',
+      '/lehnga-choli/NAVRATRI CHOLI/Tasar Silk Bandhej Print Lehenga Choli Set/WhatsApp Image 2026-11-28 at 5.17.06 PM (1).jpeg',
+      '/lehnga-choli/NAVRATRI CHOLI/Tasar Silk Bandhej Print Lehenga Choli Set/WhatsApp Image 2026-11-28 at 5.17.06 PM (2).jpeg',
+      '/lehnga-choli/NAVRATRI CHOLI/Tasar Silk Bandhej Print Lehenga Choli Set/WhatsApp Image 2026-11-28 at 5.17.07 PM.jpeg',
+      '/lehnga-choli/NAVRATRI CHOLI/Tasar Silk Bandhej Print Lehenga Choli Set/WhatsApp Image 2026-11-28 at 5.17.07 PM (1).jpeg',
+      '/lehnga-choli/NAVRATRI CHOLI/Tasar Silk Bandhej Print Lehenga Choli Set/WhatsApp Image 2026-11-28 at 5.17.08 PM.jpeg',
+      '/lehnga-choli/NAVRATRI CHOLI/Tasar Silk Bandhej Print Lehenga Choli Set/WhatsApp Image 2026-11-28 at 5.17.08 PM (1).jpeg',
+    ],
+    badge: 'Navratri special',
+  },
+  {
+    id: 'vichitra-navratri',
+    title: 'Vichitra Silk Lehenga Choli Set',
+    detail: 'Mustard yellow and Fenta red · Full-stitched 42" waist, 42" length, 3 m flair · Blouse M-XXL · 2.3 m dupatta',
+    price: 1500,
+    weight: '850 gm',
+    category: 'Lehenga Choli',
+    subcategory: 'Navratri Choli',
+    image: '/lehnga-choli/NAVRATRI CHOLI/Vichitra Silk Lehenga Choli Set/WhatsApp Image 2026-11-28 at 5.17.09 PM.jpeg',
+    images: [
+      '/lehnga-choli/NAVRATRI CHOLI/Vichitra Silk Lehenga Choli Set/WhatsApp Image 2026-11-28 at 5.17.09 PM.jpeg',
+      '/lehnga-choli/NAVRATRI CHOLI/Vichitra Silk Lehenga Choli Set/WhatsApp Image 2026-11-28 at 5.17.09 PM (1).jpeg',
+      '/lehnga-choli/NAVRATRI CHOLI/Vichitra Silk Lehenga Choli Set/WhatsApp Image 2026-11-28 at 5.17.10 PM.jpeg',
+      '/lehnga-choli/NAVRATRI CHOLI/Vichitra Silk Lehenga Choli Set/WhatsApp Image 2026-11-28 at 5.17.10 PM (1).jpeg',
+      '/lehnga-choli/NAVRATRI CHOLI/Vichitra Silk Lehenga Choli Set/WhatsApp Image 2026-11-28 at 5.17.11 PM.jpeg',
+      '/lehnga-choli/NAVRATRI CHOLI/Vichitra Silk Lehenga Choli Set/WhatsApp Image 2026-11-28 at 5.17.11 PM (1).jpeg',
+    ],
+    badge: 'Navratri special',
+  },
+  {
+    id: 'rose-silk-saree',
+    title: 'Rose Silk Soft Silk Saree with Zari Weaving Buttis & Tassels Pallu',
+    detail: 'Soft silk · Zari weaving butties · Tassel pallu',
+    price: 1499,
+    weight: '—',
+    category: 'Saree',
+    subcategory: 'Silk Saree',
+    image: '/saree/Rose Silk Soft Silk Saree with Zari Weaving Buttis & Tassels Pallu/WhatsApp Image 2026-11-28 at 2.18.58 PM.jpeg',
+    badge: 'New arrival',
+  },
+  {
+    id: 'kanjeevaram-lehenga',
+    title: 'Pure Kanjeevaram Silk Jacquard Lehenga with Full-Stitched Maggam Work Blouse & Cutwork Dupatta',
+    detail: '42" length · 4 meter flair · Full-stitched free-size blouse · Cutwork dupatta',
+    price: 2999,
+    weight: '—',
+    category: 'Lehenga Choli',
+    subcategory: 'Traditional Lehenga Choli',
+    image: '/lehnga-choli/TREDITIONAL LAHENGA CHOLI/Pure Kanjeevaram Silk Jacquard Lehenga with Full-Stitched Maggam Work Blouse & Cutwork Dupatta/WhatsApp Image 2026-11-28 at 3.58.02 PM.jpeg',
+    badge: 'Wedding edit',
+  },
+  {
+    id: 'rust-orange-suit',
+    title: 'Rust Orange Maska Cotton Embroidered Suit Set with Gold Coin Dupatta',
+    detail: 'Sizes M (38), L (40), XL (42) · Weight: 0.770 kg',
+    price: 2299,
+    weight: '770 gm',
+    category: 'Kurti',
+    subcategory: '3 Piece Set',
+    image: '/kurti/3 piece pair/Rust Orange Maska Cotton Embroidered Suit Set with Gold Coin Dupatta/WhatsApp Image 2026-11-28 at 3.57.17 PM.jpeg',
+    badge: 'New arrival',
+  },
+  {
+    id: 'fendy-anarkali',
+    title: 'Fendy Silk Embroidered Anarkali Suit Set with Pant & Dupatta',
+    detail: 'Sizes M (38), L (40), XL (42), XXL (44) · Margin up to 3XL · Weight: approx. 1 kg',
+    price: 1499,
+    weight: 'Approx. 1 kg',
+    category: 'Kurti',
+    subcategory: '3 Piece Set',
+    image: '/kurti/3 piece pair/Fendy Silk Embroidered Anarkali Suit Set with Pant & Dupatta/WhatsApp Image 2026-11-28 at 3.57.19 PM.jpeg',
+    badge: 'Bestseller',
+  },
+  {
+    id: 'fox-georgette-gown',
+    title: 'Heavy Fox Georgette Embroidered Long Gown Set with Bottom & Dupatta',
+    detail: 'Fully stitched · Sizes M (38), L (40), XL (42), XXL (44) · Weight: 1 kg',
+    price: 2499,
+    weight: '1 kg',
+    category: 'Kurti',
+    subcategory: '3 Piece Set',
+    image: '/kurti/3 piece pair/Heavy Fox Georgette Embroidered Long Gown Set with Bottom & Dupatta/WhatsApp Image 2026-11-28 at 3.57.24 PM.jpeg',
+    badge: 'Party pick',
+  },
+  {
+    id: 'viscose-velvet-set',
+    title: 'Viscose Velvet Embroidered Kurta & Palazzo Set with Georgette Dupatta',
+    detail: 'Sizes M (38), L (40), XL (42), XXL (44) · Margin up to 3XL · Weight: approx. 1.2 kg',
+    price: 2499,
+    weight: 'Approx. 1.2 kg',
+    category: 'Kurti',
+    subcategory: '3 Piece Set',
+    image: '/kurti/3 piece pair/Viscose Velvet Embroidered Kurta & Palazzo Set with Georgette Dupatta/WhatsApp Image 2026-11-28 at 3.57.29 PM.jpeg',
+    badge: 'Festive pick',
+  },
+  {
+    id: 'two-tone-tissue-set',
+    title: 'Two-Tone Line Tissue Embroidered Top & Bottom Set with Matching Batwa',
+    detail: 'Sizes M (38"), L (40"), XL (42"), XXL (44") · Weight: 0.700 kg',
+    price: 2999,
+    weight: '700 gm',
+    category: 'Kurti',
+    subcategory: '2 Piece Set',
+    image: '/kurti/2 piece pair/Two-Tone Line Tissue Embroidered Top & Bottom Set with Matching Batwa/WhatsApp Image 2026-11-28 at 3.57.41 PM.jpeg',
+    badge: 'Occasion wear',
+  },
+  {
+    id: 'rayon-slub-set',
+    title: 'Rayon Slub Embroidered Top & Bottom Set (XXS to 3XL)',
+    detail: 'Sizes XXS, XS, S, M, L, XL, XXL, 3XL',
+    price: 999,
+    weight: '—',
+    category: 'Kurti',
+    subcategory: '2 Piece Set',
+    image: '/kurti/2 piece pair/Rayon Slub Embroidered Top & Bottom Set (XXS to 3XL)/WhatsApp Image 2026-11-28 at 3.57.44 PM.jpeg',
+    badge: 'Great value',
+  },
+  {
+    id: 'rayon-cotton-sleeveless-set',
+    title: "Women's Rayon Cotton Sleeveless Kurta & Bottom Set (S to XXL)",
+    detail: 'Sizes S, M, L, XL, XXL',
+    price: 950,
+    weight: '—',
+    category: 'Kurti',
+    subcategory: '2 Piece Set',
+    image: '/kurti/2 piece pair/Rayon Cotton Sleeveless Kurta & Bottom Set (S to XXL)/WhatsApp Image 2026-11-28 at 3.57.52 PM (1).jpeg',
+    badge: 'New arrival',
+  },
+  {
+    id: 'pure-cotton-set',
+    title: "Women's Pure Cotton Embroidered Kurta & Bottom Set (S to 6XL)",
+    detail: 'Sizes S, M, L, XL, XXL, 3XL, 4XL, 5XL, 6XL',
+    price: 999,
+    weight: '—',
+    category: 'Kurti',
+    subcategory: '2 Piece Set',
+    image: '/kurti/2 piece pair/Women\'s Pure Cotton Embroidered Kurta & Bottom Set (S to 6XL)/WhatsApp Image 2026-11-28 at 3.57.49 PM.jpeg',
+    badge: 'Plus size',
+  },
+  {
+    id: 'rayon-embroidered-set',
+    title: "Women's Rayon Embroidered Kurta & Bottom Set (S to 8XL)",
+    detail: 'Sizes S, M, L, XL, XXL, 3XL, 4XL, 5XL, 6XL, 7XL, 8XL',
+    price: 1349,
+    weight: '—',
+    category: 'Kurti',
+    subcategory: '2 Piece Set',
+    image: '/kurti/2 piece pair/Women\'s Rayon Embroidered Kurta & Bottom Set (S to 8XL)/WhatsApp Image 2026-11-28 at 3.57.54 PM.jpeg',
+    badge: 'Inclusive fit',
+  },
+  {
+    id: 'royal-pink-lehenga',
+    title: 'Royal Pink Frendy Silk Sequins & Thread Embroidered Lehenga Choli Set',
+    detail: 'Semi-stitched free-size lehenga up to 42" waist · 41" length · Unstitched blouse: 1 meter',
+    price: 3350,
+    weight: '—',
+    category: 'Lehenga Choli',
+    subcategory: 'Traditional Lehenga Choli',
+    image: '/lehnga-choli/TREDITIONAL LAHENGA CHOLI/Royal Pink Frendy Silk Sequins & Thread Embroidered Lehenga Choli Set/WhatsApp Image 2026-11-28 at 3.57.59 PM.jpeg',
+    badge: 'New arrival',
+  },
+  {
+    id: 'net-ruffle-lehenga',
+    title: 'Net Ruffle Multi-Dori & Sequence Embroidered Lehenga Choli Set',
+    detail: '4 meter flair · Semi-stitched lehenga · Unstitched blouse fits up to 44" bust',
+    price: 3499,
+    weight: '—',
+    category: 'Lehenga Choli',
+    subcategory: 'Designer Lehenga Choli',
+    image: '/lehnga-choli/TREDITIONAL LAHENGA CHOLI/Net Ruffle Multi-Dori & Sequence Embroidered Lehenga Choli Set/WhatsApp Image 2026-11-28 at 4.09.45 PM.jpeg',
+    badge: 'Designer pick',
+  },
+  {
+    id: 'star-georgette-lehenga',
+    title: 'Star Georgette Digital Print Zari & Sequence Embroidered Lehenga Choli Set',
+    detail: 'Georgette lehenga choli · Digital print · Zari and sequence embroidery',
+    price: 3800,
+    weight: '—',
+    category: 'Lehenga Choli',
+    subcategory: 'Designer Lehenga Choli',
+    image: '/lehnga-choli/TREDITIONAL LAHENGA CHOLI/Star Georgette Digital Print Zari & Sequence Embroidered Lehenga Choli Set/WhatsApp Image 2026-11-28 at 4.09.40 PM.jpeg',
+    badge: 'Just arrived',
+  },
+  {
+    id: 'vichitra-silk-lehenga',
+    title: 'Vichitra Silk Zari & Sequence Embroidered Lehenga Choli Set',
+    detail: 'Vichitra silk · Zari and sequence embroidery',
+    price: 3900,
+    weight: '—',
+    category: 'Lehenga Choli',
+    subcategory: 'Traditional Lehenga Choli',
+    image: '/lehnga-choli/TREDITIONAL LAHENGA CHOLI/Vichitra Silk Zari & Sequence Embroidered Lehenga Choli Set/WhatsApp Image 2026-11-28 at 4.09.43 PM.jpeg',
+    badge: 'Occasion edit',
+  },
   {
     id: 'mrudangi-tissue',
     title: 'Mrudangi Pure Banarasi Tissue Silk Saree with Contrast Paithani Border',
@@ -31,7 +314,7 @@ const products = [
     weight: '—',
     category: 'Saree',
     subcategory: 'Banarasi Saree',
-    image: '/WhatsApp Image 2026-11-28 at 1.56.36 PM.jpeg',
+    image: '/saree/Mrudangi Pure Banarasi Tissue Silk Saree With Contrast Paithani Border/WhatsApp Image 2026-11-28 at 1.56.36 PM.jpeg',
     badge: 'New arrival',
   },
   {
@@ -42,7 +325,7 @@ const products = [
     weight: '500 gm',
     category: 'Saree',
     subcategory: 'Banarasi Saree',
-    image: '/WhatsApp Image 2026-11-28 at 1.31.43 PM (1).jpeg',
+    image: '/saree/Navy Blue Soft Banarasi Silk Saree/WhatsApp Image 2026-11-28 at 1.31.43 PM (1).jpeg',
     badge: 'Bestseller',
   },
   {
@@ -53,7 +336,7 @@ const products = [
     weight: '850 gm',
     category: 'Saree',
     subcategory: 'Silk Saree',
-    image: '/WhatsApp Image 2026-11-28 at 1.31.48 PM.jpeg',
+    image: '/saree/Pure & Soft Rajwadi Pashmina Silk Wearing Saree With Kashmiri Thread Woven Pallu,Zari Border & Running Butti Blouse/WhatsApp Image 2026-11-28 at 1.31.48 PM.jpeg',
     badge: 'Just arrived',
   },
   {
@@ -64,7 +347,7 @@ const products = [
     weight: '—',
     category: 'Saree',
     subcategory: 'Designer Saree',
-    image: '/WhatsApp Image 2026-11-28 at 1.31.50 PM.jpeg',
+    image: '/saree/Traditional Pure Dola Silk Jacquard Wearing Saree/WhatsApp Image 2026-11-28 at 1.31.54 PM.jpeg',
     badge: 'Festive pick',
   },
 ]
@@ -82,6 +365,8 @@ function Icon({ name, size = 18 }) {
     heart: <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z" />,
     pin: <><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" /><circle cx="12" cy="10" r="2.5" /></>,
     menu: <><path d="M4 7h16" /><path d="M4 12h16" /><path d="M4 17h16" /></>,
+    instagram: <><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none" /></>,
+    facebook: <path d="M14 21v-8h3l.5-3H14V8.2c0-1 .3-1.7 1.8-1.7h2V3.8c-.4-.1-1.7-.2-2.8-.2-2.8 0-4.7 1.7-4.7 4.8V10H8v3h2.3v8H14Z" />,
   }
   return (
     <svg aria-hidden="true" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
@@ -101,13 +386,47 @@ function orderLink(product) {
 
 function ProductCard({ product }) {
   const originalPrice = Math.round(product.price * 1.1)
+  const [galleryIndex, setGalleryIndex] = useState(0)
+  const [touchStart, setTouchStart] = useState(null)
+  const images = product.images?.length ? product.images : [product.image]
+
+  const showPrevious = (event) => {
+    event?.preventDefault()
+    event?.stopPropagation()
+    setGalleryIndex((index) => (index - 1 + images.length) % images.length)
+  }
+
+  const showNext = (event) => {
+    event?.preventDefault()
+    event?.stopPropagation()
+    setGalleryIndex((index) => (index + 1) % images.length)
+  }
+
+  const handleTouchEnd = (event) => {
+    if (touchStart === null) return
+    const distance = event.changedTouches[0].clientX - touchStart
+    if (Math.abs(distance) > 45) {
+      distance > 0 ? showPrevious() : showNext()
+    }
+    setTouchStart(null)
+  }
+
   return (
     <article className="product-card">
-      <a className="product-image-link" href={orderLink(product)} target="_blank" rel="noreferrer" aria-label={`Enquire about ${product.title} on WhatsApp`}>
-        <img className="product-image" src={product.image} alt={product.title} loading="lazy" />
+      <div className="product-image-link" onTouchStart={(event) => setTouchStart(event.touches[0].clientX)} onTouchEnd={handleTouchEnd}>
+        <a href={orderLink(product)} target="_blank" rel="noreferrer" aria-label={`Enquire about ${product.title} on WhatsApp`}>
+          <img className="product-image" src={images[galleryIndex]} alt={`${product.title} - view ${galleryIndex + 1}`} loading="lazy" />
+        </a>
         <span className="product-badge">{product.badge}</span>
         <span className="quick-view"><Icon name="bag" size={16} /> Enquire</span>
-      </a>
+        {images.length > 1 && (
+          <>
+            <button className="gallery-button gallery-button-prev" type="button" onClick={showPrevious} aria-label="Previous photo">&#8249;</button>
+            <button className="gallery-button gallery-button-next" type="button" onClick={showNext} aria-label="Next photo">&#8250;</button>
+            <span className="gallery-count">{galleryIndex + 1} / {images.length}</span>
+          </>
+        )}
+      </div>
       <div className="product-copy">
         <p className="product-category">{product.subcategory}</p>
         <h3>{product.title}</h3>
@@ -199,7 +518,7 @@ function App() {
                 <div className="hero-note"><span className="note-star">✳</span> Made for the moments that matter</div>
               </div>
               <div className="hero-visual">
-                <img src="/WhatsApp Image 2026-11-28 at 1.31.43 PM (2).jpeg" alt="Model wearing a navy blue Banarasi saree" />
+                <img src="/saree/Rose Silk Soft Silk Saree with Zari Weaving Buttis & Tassels Pallu/WhatsApp Image 2026-11-28 at 2.18.58 PM.jpeg" alt="Rose silk soft silk saree" />
                 <div className="hero-image-caption"><span>THE BANARASI EDIT</span><span>01 / 03</span></div>
                 <div className="hero-seal"><span>ROOTED IN</span><strong>India</strong><span>WORN EVERYWHERE</span></div>
               </div>
@@ -281,7 +600,7 @@ function App() {
           <div className="footer-brand">
             <img src="/logo.jpeg" alt="Narachi Texworld" />
             <p>Indian wear with a little more meaning.<br />Made for your moments, from our home in Surat.</p>
-            <div className="social-links"><a href={instagramUrl} target="_blank" rel="noreferrer">Instagram <Icon name="arrow" size={14} /></a><a href={facebookUrl} target="_blank" rel="noreferrer">Facebook <Icon name="arrow" size={14} /></a></div>
+            <div className="social-links"><a href={instagramUrl} target="_blank" rel="noreferrer" aria-label="Follow Narachi Texworld on Instagram"><Icon name="instagram" size={18} /><span>Instagram</span></a><a href={facebookUrl} target="_blank" rel="noreferrer" aria-label="Follow Narachi Texworld on Facebook"><Icon name="facebook" size={18} /><span>Facebook</span></a></div>
           </div>
           <div className="footer-column"><h3>Explore</h3><a href="#/home" onClick={() => navigate('home')}>Home</a><a href="#/new-arrivals" onClick={() => navigate('new-arrivals')}>New arrivals</a>{categories.map(({ name }) => <a key={name} href="#/collections" onClick={() => navigate('collections', name)}>{name}</a>)}</div>
           <div className="footer-column"><h3>We’re here for you</h3><a href="tel:+919054909085">Customer care: +91 90549 09085</a><a href="https://wa.me/918238854763" target="_blank" rel="noreferrer">WhatsApp: +91 82388 54763</a><a href="mailto:NarachiTexworld@Gmail.Com">NarachiTexworld@Gmail.Com</a><p className="address"><Icon name="pin" size={16} /> 007 Fairmount Park, opposite Orange Business Park, near RTM 2, Saroli, Surat – 395010</p></div>
